@@ -243,6 +243,43 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "clinica-app",
+    name: "PsiUnisantos — Gestão de Clínica",
+    repo: "pce-clinica-psicologia/clinica-app",
+    kindLabel: "Projeto em equipe · Backend",
+    tagline:
+      "Sistema de gestão da clínica-escola de psicologia, construído por squads no mesmo monorepo — fiquei com os épicos de agendamento e de triagem e prontuário.",
+    description:
+      "Projeto em equipe com client React, server Spring Boot e MySQL. Minha parte foram dois épicos inteiros: a agenda, que só aceita consulta entre o paciente e o psicólogo vinculado a ele e recusa conflito de horário, e a triagem com prontuário, em que o dado clínico fica restrito a quem atende o paciente.",
+    highlights: [
+      "Agendamento com checagem de conflito de psicólogo, paciente e sala, e séries recorrentes",
+      "Regra de vínculo: só o psicólogo vinculado agenda e acessa o dado clínico do paciente",
+      "Triagem, anamnese e prontuário, com a secretaria vendo só a parte administrativa",
+      "Entregue em PRs revisados por colegas, com JUnit e E2E rodando em CI",
+    ],
+    stack: ["Java", "Spring Boot", "MySQL", "React", "TypeScript", "Docker"],
+    link: "https://github.com/pce-clinica-psicologia/clinica-app",
+  },
+  {
+    id: "riscv-simulator",
+    name: "Simulador de Computador RISC-V",
+    repo: "simulador-riscv-grupo7",
+    kindLabel: "Acadêmico · Arquitetura",
+    tagline:
+      "Um computador completo simulado em C: CPU RV32I, barramento, RAM e VRAM, periféricos e uma instrução própria.",
+    description:
+      "Projeto final de Organização de Computadores, feito em dupla. Cada instrução é buscada na memória pelo barramento, decodificada e executada, com o vídeo lendo a VRAM e o teclado gerando interrupção. Vai além do enunciado com cache, depurador interativo e um modelo de pipeline.",
+    highlights: [
+      "Base RV32I completa mais a instrução MAX, com interrupções e retorno por MRET",
+      "Cache associativa de 4 vias com LRU entre a CPU e o barramento",
+      "Modo depurador: passo a passo, breakpoints, registradores e memória",
+      "Modelo de pipeline de 5 estágios com hazards, comparado ao ciclo único",
+      "144 verificações automáticas rodando em CI",
+    ],
+    stack: ["C", "RISC-V", "GCC", "Make", "GitHub Actions"],
+    link: "https://github.com/enzo-going/simulador-riscv-grupo7",
+  },
+  {
     id: "windows-deploy-kit",
     name: "Windows Deploy Kit",
     repo: "windows-deploy-kit",
@@ -296,7 +333,7 @@ export const projects: Project[] = [
 export const skillGroups: SkillGroup[] = [
   {
     title: "Linguagens",
-    items: ["Python", "C", "TypeScript / JavaScript", "SQL", "PowerShell"],
+    items: ["Python", "Java", "C", "TypeScript / JavaScript", "SQL", "PowerShell"],
   },
   {
     title: "Frontend",
@@ -315,7 +352,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Backend & Automação",
-    items: ["Node.js / Express", "Flask", "APIs", "Scripts Python", "Automação de rotinas"],
+    items: ["Java / Spring Boot", "Node.js / Express", "Flask", "APIs", "Scripts Python", "Automação de rotinas"],
   },
   {
     title: "Redes & Segurança",
@@ -329,12 +366,13 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Ferramentas",
-    items: ["Git", "GitHub", "GitHub Actions", "VS Code", "PowerShell"],
+    items: ["Git", "GitHub", "GitHub Actions", "Docker", "VS Code", "PowerShell"],
   },
 ];
 
 export const marqueeItems = [
   "Python",
+  "Java",
   "C",
   "TypeScript",
   "React",
@@ -342,6 +380,7 @@ export const marqueeItems = [
   "scikit-learn",
   "SQL",
   "Flask",
+  "Spring Boot",
   "Node.js",
   "Express",
   "Jupyter",
