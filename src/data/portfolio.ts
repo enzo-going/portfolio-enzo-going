@@ -123,6 +123,31 @@ export const projects: Project[] = [
     link: "https://github.com/enzo-going/corptv",
   },
   {
+    id: "odoye-pratas",
+    image: {
+      src: "/projects/odoye-pratas.webp",
+      alt: "Página de pingentes do catálogo Odoyê Pratas: busca por nome ou código, ordenação e a grade de peças com fotos limpas",
+    },
+    name: "Odoyê Pratas — Catálogo online",
+    repo: "odoyepratas.com.br",
+    kindLabel: "Freelance · Site em produção",
+    tagline:
+      "Catálogo online de uma loja de joias em prata que vende pelo WhatsApp: cada peça com foto, preço e um botão que já abre a conversa com o nome e o código dela.",
+    description:
+      "Projeto freelance para uma cliente real, do domínio à entrega. As fotos vinham da fornecedora com etiquetas de preço e peças vizinhas no quadro; um pipeline em Python separou as páginas, recortou cada peça e removeu etiqueta e vizinha em 123 fotos, todas revisadas. O site é estático, no domínio da loja, sem mensalidade de hospedagem, e a cliente tem um painel próprio para mudar preço e disponibilidade sem depender de mim. Na entrega, ela resumiu: \"o site superou minhas expectativas\".",
+    highlights: [
+      "245 peças em 4 categorias, com busca por nome ou código e botão de WhatsApp em cada uma",
+      "Pipeline de fotos com OpenCV: recorte por peça e remoção automática de etiqueta e peça vizinha",
+      "Painel da cliente com login: disponibilidade e preço em um toque, publicados por botão",
+      "Banco com regras de acesso por linha (RLS); migrations e importação testadas em CI",
+      "Publicação travada por um verificador de todas as páginas, ~9.000 links internos, sitemap e cabeçalhos de segurança",
+      "Indexado no Google; um bloqueio de robôs da CDN que barrava o Googlebot foi achado no log e corrigido",
+    ],
+    stack: ["Astro", "TypeScript", "Supabase", "Cloudflare Workers", "Python", "OpenCV"],
+    linkNote: "código privado (projeto de cliente)",
+    demo: { href: "https://odoyepratas.com.br/", label: "Ver o site no ar" },
+  },
+  {
     id: "ti-chamados",
     image: {
       src: "/projects/ti-chamados.webp",
@@ -409,6 +434,14 @@ export const timeline: TimelineEntry[] = [
     description:
       "Rotina técnica de TI: suporte, organização de sistemas e documentos e automação de processos — contexto que originou o CorporTV, o PDF Document Manager e o Windows Deploy Kit.",
     tags: ["Suporte técnico", "Automação", "Sistemas internos"],
+  },
+  {
+    org: "Freelance",
+    role: "Desenvolvimento de sites para pequenos negócios",
+    period: "2026",
+    description:
+      "Projetos sob medida para clientes reais, do domínio à entrega: o catálogo da Odoyê Pratas foi entregue em dezembro de 2026, com painel para a cliente e site indexado no Google.",
+    tags: ["Freelance", "Sites", "Atendimento ao cliente"],
   },
   {
     org: "Projetos aplicados",
